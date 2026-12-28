@@ -6,9 +6,13 @@
 ![Description of what the project looks like or how its main parts work together](visuals/overview.png)
 -->
 
+<!-- Optional: add a short ## Quick start section if someone can run or preview the project in a few steps. -->
+
 ## Status
 
 Planning. The first milestone and verification criteria are pending.
+
+- **Next step:** Define the first milestone and repeatable check in [tests/README.md](tests/README.md).
 
 <!-- While work is in progress, summarize what works and the next milestone. When the project is done, summarize the finished result and what was verified. Embed a real build photo or app screenshot here when available, and link the demo or release if there is one. Put detailed test results in tests/README.md. -->
 

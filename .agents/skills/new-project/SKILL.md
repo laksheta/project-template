@@ -32,6 +32,6 @@ Create a self-contained repository for a new project. Use `project-template` onc
    - Hardware projects: create `bom/README.md` and, if wiring or circuitry is involved, `schematic/ltspice/` following `.agents/skills/hardware-design/SKILL.md`.
    - Software/firmware/docs: add `app/`, `firmware/`, `docs/`, or `milestones/` only when the work calls for them, and link useful entry points from the root `README.md`.
 
-6. **Initial commit**:
+6. **Initial commit and remote**:
    - Stage and commit with an imperative subject (e.g. `Set up the project repository`).
-   - Report whether a GitHub remote is configured or still pending.
+   - If the user wants a GitHub repository created right away and `gh` is available, run `gh repo create <name> --public --source=. --remote=origin --push` (or report that the remote is still pending).

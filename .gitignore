@@ -1,10 +1,31 @@
-# Local configuration
+# Local configuration and secrets
 .env
 .env.*
 !.env.example
 !.env.*.example
 
-# Files created by the operating system
+# Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# --- Trim unused stack sections below when creating a new project ---
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# LTspice simulation outputs
+*.raw
+*.op.raw
+*.net
+*.fft
+*.log
+
+# Firmware (PlatformIO / Arduino / Pico)
+.pio/
+
+# Node / Web
+node_modules/
+dist/

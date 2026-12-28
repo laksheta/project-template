@@ -2,20 +2,23 @@
 
 ## Start a project
 
-Use a short, lowercase, hyphenated repository name such as `temperature-logger`. Create a new folder and run `git init -b main` there. Keep this template's `AGENTS.md`, `CONTRIBUTING.md`, and example `README.md` in `project-template` as references. Use `.gitignore` and `tests/README.md` as copyable starters and tailor them to the project.
+Use a short, lowercase, hyphenated repository name such as `temperature-logger`. Create a new folder and run `git init -b main` there (or generate from this repository on GitHub).
 
-Write a fresh README for the project using the example's layout. Create an overview visual and embed it after the summary. Define one small first milestone and a way to verify it in `tests/README.md`. Choose a license for the project if you want to grant reuse rights.
+Copy `.gitignore`, `tests/README.md`, `AGENTS.md`, and `.agents/skills/verify-and-ship/SKILL.md` from `project-template` into the new repository. For hardware projects, also copy `.agents/skills/hardware-design/SKILL.md`. Keep `.agents/skills/new-project/SKILL.md` in `project-template` only. After setup, the new repository stands on its own and does not need to reference `project-template`.
+
+Tailor `.gitignore` by removing unused stack sections, fill in the **Project-specific notes** in `AGENTS.md` as commands become known, write a fresh `README.md` using the example layout, embed an overview visual, and define one small first milestone with a repeatable check in `tests/README.md`. Choose a license if you want to grant reuse rights.
 
 ## Minimum content
 
 | Path | What belongs there |
 | --- | --- |
 | `README.md` | A short project description, an embedded overview visual, current status or finished result, and links to the project files. Include a short quick start if useful. |
+| `AGENTS.md` | Portable agent rules plus a short **Project-specific notes** section with this repo's commands, target hardware, and constraints. |
 | `visuals/` | A project photo, screenshot, or concept illustration that shows what the project looks like or how its main parts work together. Use descriptive alt text in the README and caption mockups. |
-| `tests/README.md` | The first repeatable check, its expected result, and the actual result once it has been run. |
+| `tests/README.md` | Repeatable checks (with check type, expected result, and actual result) plus current next steps or blockers. |
 | `bom/README.md` (hardware projects) | A sourced bill of materials for the first build, with Shopee Indonesia as the first marketplace to check. Link it from the main README. |
 | `schematic/ltspice/` (hardware with wiring or circuitry) | The native LTspice `.asc` schematic and a README that links to it. Link that README from the main README. |
-| `.gitignore` | Local files and generated output that should stay out of Git. Add rules for the tools this project uses. |
+| `.gitignore` | Local files and generated output that should stay out of Git. Trim or extend the starter rules for the tools this project uses. |
 
 ## Project folders
 
@@ -23,7 +26,7 @@ Add folders as the work calls for them. Link useful entry points from the root R
 
 | Folder | Content |
 | --- | --- |
-| `docs/` | Detailed assembly, setup, operating instructions, or supporting notes. Link each useful document from **Project files**. |
+| `docs/` | Detailed assembly, setup, operating instructions, design decisions, or supporting notes. Link each useful document from **Project files**. |
 | `app/` | Standalone application source and instructions to build or run it. Use the framework's normal layout within the app. |
 | `firmware/` | Microcontroller source, board and toolchain details, and build and flash steps. |
 | `milestones/` | Milestone plans and acceptance criteria when they need more room than the root README. |
@@ -40,7 +43,7 @@ Use LTspice for circuit schematics. Save the editable `.asc` file in `schematic/
 
 Finish the applicable hardware deliverables before marking the project complete. Confirm that the linked BOM reflects the parts used and that the editable LTspice schematic reflects the wiring or circuit built.
 
-Update **Status** on the main README with what was built and what you verified. Show the finished project there with a build photo or app screenshot when available. If you have a demo video or release, link it from the same section. Use `tests/README.md` for the steps, measurements, and results behind the summary.
+Update **Status** on the main README with what was built and what you verified. Show the finished project there with a build photo or app screenshot when available. If you have a demo video or release, link it from the same section. Use `tests/README.md` for the steps, measurements, and results behind the summary, keeping build, software test, simulation, and physical hardware results separate.
 
 ## Git commits
 
@@ -57,4 +60,4 @@ Document the first bench test
 
 ## Push completed work
 
-Once the requested work is complete and you have run the applicable checks, push the completed commits to the project's configured public GitHub remote. Follow the project's branch workflow and verify that the remote branch contains the finished commits. If the project has no configured public remote, report that the push is pending.
+Once the requested work is complete and you have run the applicable checks, push the completed commits to the project's configured public GitHub remote. Follow the project's branch workflow and verify that the remote branch contains the finished commits. If the project has no configured public remote yet, create one (e.g. `gh repo create <name> --public --source=. --remote=origin --push`) or report that the push is pending.
