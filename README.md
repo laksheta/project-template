@@ -26,3 +26,8 @@ Planning. The first milestone and verification criteria are pending.
 - [LTspice schematic](schematic/ltspice/README.md)
 - [Assembly notes](docs/assembly.md)
 -->
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI), Antigravity (Google)
